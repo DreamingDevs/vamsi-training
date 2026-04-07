@@ -8,7 +8,7 @@ This repository is dedicated to mastering Data Structures and Algorithms (DSA) t
 * **The README for each problem must include:**
     1.  **Approach:** A clear explanation of the logic (e.g., Two Pointers, BFS, Dynamic Programming).
     2.  **Complexity Analysis:** Detailed Time Complexity and Space Complexity using Big O notation.
-    3.  **Key Insights:** Any edge cases, optimizations, or "Aha!" moments encountered during the process.
+    3.  **Key Insights:** Any edge cases and optimizations encountered during the process.
 
 ---
 
